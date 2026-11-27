@@ -1,0 +1,553 @@
+{
+  "topic": "Generative AI & Academic Integrity: How universities detect and policy-manage LLM-generated coursework vs. fostering creative integration.",
+  "summary": {
+    "topic": "Generative AI & Academic Integrity: How universities detect and policy-manage LLM-generated coursework vs. fostering creative integration.",
+    "total_nodes": 40,
+    "total_edges": 20,
+    "total_triads": 20,
+    "node_type_counts": {
+      "method": 20,
+      "limitation": 20
+    },
+    "methodologies_extracted": 20,
+    "structural_hole_applicable": true
+  },
+  "structural_hole_applicable": true,
+  "nodes": [
+    {
+      "id": "Conceptual-Exploration",
+      "node_type": "method",
+      "year": 2025,
+      "paper_id": "arXiv:2502.05698",
+      "title": "A Conceptual Exploration of Generative AI-Induced Cognitive Dissonance and its Emergence in University-Level Academic Writing",
+      "source": "arxiv",
+      "limitations": "The integration of Generative Artificial Intelligence (GenAI) into university-level academic writing presents both opportunities and challenges, particularly in relation to cognitive dissonance (CD)."
+    },
+    {
+      "id": "The integration of Generative Artificial Intelligence (GenAI)...",
+      "node_type": "limitation",
+      "year": 2025,
+      "paper_id": "arXiv:2502.05698",
+      "source": "arxiv"
+    },
+    {
+      "id": "Bringing-Classroom",
+      "node_type": "method",
+      "year": 2026,
+      "paper_id": "arXiv:2604.16328",
+      "title": "Bringing AI into the Classroom: A Structured Approach for Integrating AI into Software Engineering Education",
+      "source": "arxiv",
+      "limitations": "Addresses technical constraints in: The recent emergence of generative AI and Large Language Models (LLMs), particularly following the release of ChatGPT in late 2022, has significantly impacted b"
+    },
+    {
+      "id": "Addresses technical constraints in: The recent emergence...",
+      "node_type": "limitation",
+      "year": 2026,
+      "paper_id": "arXiv:2604.16328",
+      "source": "arxiv"
+    },
+    {
+      "id": "Understanding-How",
+      "node_type": "method",
+      "year": 2025,
+      "paper_id": "arXiv:2506.20463",
+      "title": "Understanding How University Guidelines Address Privacy and Security Issues of Generative AI in Academic Settings",
+      "source": "arxiv",
+      "limitations": "However, state-of-the-art GenAI systems driving this transformation are predominantly developed and controlled by a small number of private companies; there is little clarity about their data retention practices and limited user control ove"
+    },
+    {
+      "id": "However, state-of-the-art GenAI systems driving this transformation...",
+      "node_type": "limitation",
+      "year": 2025,
+      "paper_id": "arXiv:2506.20463",
+      "source": "arxiv"
+    },
+    {
+      "id": "Report-Chiir",
+      "node_type": "method",
+      "year": 2026,
+      "paper_id": "arXiv:2606.08936",
+      "title": "Report on CHIIR 2026 Workshop on Generative AI and Academic Search (GAI&AS)",
+      "source": "arxiv",
+      "limitations": "The workshop brought together researchers in human information interaction and information retrieval to explore key challenges and opportunities in designing and evaluating future academic search systems that integrate GenAI, moving beyond "
+    },
+    {
+      "id": "The workshop brought together researchers in human...",
+      "node_type": "limitation",
+      "year": 2026,
+      "paper_id": "arXiv:2606.08936",
+      "source": "arxiv"
+    },
+    {
+      "id": "Patterns-Learner-ai",
+      "node_type": "method",
+      "year": 2026,
+      "paper_id": "arXiv:2607.24755",
+      "title": "Patterns of Learner-AI Interaction and Academic Performance in an Object-Oriented Programming Course",
+      "source": "arxiv",
+      "limitations": "Generative artificial intelligence (GenAI) tools are increasingly used by students in programming education, yet evidence on their educational impact remains mixed."
+    },
+    {
+      "id": "Generative artificial intelligence (GenAI) tools are increasingly...",
+      "node_type": "limitation",
+      "year": 2026,
+      "paper_id": "arXiv:2607.24755",
+      "source": "arxiv"
+    },
+    {
+      "id": "Prohibition-Adoption",
+      "node_type": "method",
+      "year": 2024,
+      "paper_id": "arXiv:2410.01695",
+      "title": "From Prohibition to Adoption: How Hong Kong Universities Are Navigating ChatGPT in Academic Workflows",
+      "source": "arxiv",
+      "limitations": "Addresses technical constraints in: This paper aims at comparing the time when Hong Kong universities used to ban ChatGPT to the current periods where it has become integrated in the academic proc"
+    },
+    {
+      "id": "Addresses technical constraints in: This paper aims...",
+      "node_type": "limitation",
+      "year": 2024,
+      "paper_id": "arXiv:2410.01695",
+      "source": "arxiv"
+    },
+    {
+      "id": "University-Responsible",
+      "node_type": "method",
+      "year": 2024,
+      "paper_id": "arXiv:2404.19244",
+      "title": "A University Framework for the Responsible use of Generative AI in Research",
+      "source": "arxiv",
+      "limitations": "Despite the growing body of literature about AI's impact on academic integrity for undergraduate students, there has been comparatively little attention on the impacts of generative AI for research integrity, and the vital role of instituti"
+    },
+    {
+      "id": "Despite the growing body of literature about...",
+      "node_type": "limitation",
+      "year": 2024,
+      "paper_id": "arXiv:2404.19244",
+      "source": "arxiv"
+    },
+    {
+      "id": "Because-Wild",
+      "node_type": "method",
+      "year": 2026,
+      "paper_id": "arXiv:2605.29090",
+      "title": "\"It's OK Because...\": The Wild West of Student Rationalization of AI Use in Academic Writing",
+      "source": "arxiv",
+      "limitations": "Generative AI challenges academic integrity not only by enabling students to delegate substantial portions of their academic work, but also by blurring the ethical boundaries by which students distinguish acceptable assistance from miscondu"
+    },
+    {
+      "id": "Generative AI challenges academic integrity not only...",
+      "node_type": "limitation",
+      "year": 2026,
+      "paper_id": "arXiv:2605.29090",
+      "source": "arxiv"
+    },
+    {
+      "id": "Computer-Science",
+      "node_type": "method",
+      "year": 2025,
+      "paper_id": "arXiv:2507.02183",
+      "title": "Computer Science Education in the Age of Generative AI",
+      "source": "arxiv",
+      "limitations": "At the same time, it highlights challenges including academic integrity concerns, the risk of over-reliance on AI, and difficulties in verifying originality."
+    },
+    {
+      "id": "At the same time, it highlights challenges...",
+      "node_type": "limitation",
+      "year": 2025,
+      "paper_id": "arXiv:2507.02183",
+      "source": "arxiv"
+    },
+    {
+      "id": "GenAI-RTS",
+      "node_type": "method",
+      "year": 2026,
+      "paper_id": "arXiv:2607.14301",
+      "title": "Measuring How Students Rely on Generative AI in Academic Writing: Development and Multi-Source Validation of the Generative AI Reliance Types Scale (GenAI-RTS)",
+      "source": "arxiv",
+      "limitations": "Addresses technical constraints in: As generative AI (GenAI) becomes increasingly embedded in undergraduate academic writing, how students rely on these tools, rather than simply whether they use "
+    },
+    {
+      "id": "Addresses technical constraints in: As generative AI...",
+      "node_type": "limitation",
+      "year": 2026,
+      "paper_id": "arXiv:2607.14301",
+      "source": "arxiv"
+    },
+    {
+      "id": "Impacts-Generative",
+      "node_type": "method",
+      "year": 2026,
+      "paper_id": "arXiv:2610.30599",
+      "title": "Impacts of generative AI skill development on academic adaptation and learning outcomes among university students",
+      "source": "arxiv",
+      "limitations": "Development was also uneven across skills, with improvement in evaluating GenAI outputs perceived as more challenging; assignments were the most frequently selected driver of skill growth."
+    },
+    {
+      "id": "Development was also uneven across skills, with...",
+      "node_type": "limitation",
+      "year": 2026,
+      "paper_id": "arXiv:2610.30599",
+      "source": "arxiv"
+    },
+    {
+      "id": "Plagiarism-Detection",
+      "node_type": "method",
+      "year": 2024,
+      "paper_id": "arXiv:2407.13105",
+      "title": "Survey on Plagiarism Detection in Large Language Models: The Impact of ChatGPT and Gemini on Academic Integrity",
+      "source": "arxiv",
+      "limitations": "The rise of Large Language Models (LLMs) such as ChatGPT and Gemini has posed new challenges for the academic community."
+    },
+    {
+      "id": "The rise of Large Language Models (LLMs)...",
+      "node_type": "limitation",
+      "year": 2024,
+      "paper_id": "arXiv:2407.13105",
+      "source": "arxiv"
+    },
+    {
+      "id": "Who-Author",
+      "node_type": "method",
+      "year": 2026,
+      "paper_id": "arXiv:2604.04700",
+      "title": "Who is the author? A legal and normative view of authorship in Generative AI-aided academic works",
+      "source": "arxiv",
+      "limitations": "The widespread adoption of generative artificial intelligence (GenAI) tools in higher education has fundamentally altered the conditions under which academic work is produced, challenging long-standing assumptions about authorship, responsi"
+    },
+    {
+      "id": "The widespread adoption of generative artificial intelligence...",
+      "node_type": "limitation",
+      "year": 2026,
+      "paper_id": "arXiv:2604.04700",
+      "source": "arxiv"
+    },
+    {
+      "id": "How-Physics",
+      "node_type": "method",
+      "year": 2025,
+      "paper_id": "arXiv:2511.11317",
+      "title": "How Physics Professors Use and Frame Generative AI Tools",
+      "source": "arxiv",
+      "limitations": "These findings reveal how GenAI is beginning to transform what it means to be a physicist, highlighting both opportunities for innovation and challenges for academic integrity and learning."
+    },
+    {
+      "id": "These findings reveal how GenAI is beginning...",
+      "node_type": "limitation",
+      "year": 2025,
+      "paper_id": "arXiv:2511.11317",
+      "source": "arxiv"
+    },
+    {
+      "id": "Generative-Tools",
+      "node_type": "method",
+      "year": 2024,
+      "paper_id": "arXiv:2408.06872",
+      "title": "Generative AI Tools in Academic Research: Applications and Implications for Qualitative and Quantitative Research Methodologies",
+      "source": "arxiv",
+      "limitations": "However, their integration into academic practice raises significant questions regarding research integrity and security, authorship, and the changing nature of scholarly work."
+    },
+    {
+      "id": "However, their integration into academic practice raises...",
+      "node_type": "limitation",
+      "year": 2024,
+      "paper_id": "arXiv:2408.06872",
+      "source": "arxiv"
+    },
+    {
+      "id": "Techniques-Supercharging",
+      "node_type": "method",
+      "year": 2023,
+      "paper_id": "arXiv:2310.17143",
+      "title": "Techniques for supercharging academic writing with generative AI",
+      "source": "arxiv",
+      "limitations": "Addresses technical constraints in: Academic writing is an indispensable yet laborious part of the research enterprise."
+    },
+    {
+      "id": "Addresses technical constraints in: Academic writing is...",
+      "node_type": "limitation",
+      "year": 2023,
+      "paper_id": "arXiv:2310.17143",
+      "source": "arxiv"
+    },
+    {
+      "id": "Co-Writing-with-AI",
+      "node_type": "method",
+      "year": 2026,
+      "paper_id": "arXiv:2604.25389",
+      "title": "Co-Writing with AI: An Empirical Study of Diverse Academic Writing Workflows",
+      "source": "arxiv",
+      "limitations": "Addresses technical constraints in: Despite AI tools becoming increasingly embedded in academic practice, little is known about how university students integrate them into their writing processes."
+    },
+    {
+      "id": "Addresses technical constraints in: Despite AI tools...",
+      "node_type": "limitation",
+      "year": 2026,
+      "paper_id": "arXiv:2604.25389",
+      "source": "arxiv"
+    },
+    {
+      "id": "Retrieval-Synthesis",
+      "node_type": "method",
+      "year": 2026,
+      "paper_id": "arXiv:2601.20749",
+      "title": "From Retrieval to Synthesis: Repair Literacy and the Domestication of Generative AI",
+      "source": "arxiv",
+      "limitations": "While normative AI literacy frameworks proliferate, empirical understanding of how students actually learn to work with generative AI remains limited."
+    },
+    {
+      "id": "While normative AI literacy frameworks proliferate, empirical...",
+      "node_type": "limitation",
+      "year": 2026,
+      "paper_id": "arXiv:2601.20749",
+      "source": "arxiv"
+    },
+    {
+      "id": "Generative-Multiple",
+      "node_type": "method",
+      "year": 2025,
+      "paper_id": "arXiv:2506.02094",
+      "title": "Generative AI for Multiple Choice STEM Assessments",
+      "source": "arxiv",
+      "limitations": "However, ensuring the mathematical accuracy and semantic integrity of generative AI output remains a significant challenge, particularly in Science, Technology, Engineering and Mathematics (STEM) disciplines."
+    },
+    {
+      "id": "However, ensuring the mathematical accuracy and semantic...",
+      "node_type": "limitation",
+      "year": 2025,
+      "paper_id": "arXiv:2506.02094",
+      "source": "arxiv"
+    },
+    {
+      "id": "Keystroke-Dynamics",
+      "node_type": "method",
+      "year": 2024,
+      "paper_id": "arXiv:2406.15335",
+      "title": "Keystroke Dynamics Against Academic Dishonesty in the Age of LLMs",
+      "source": "arxiv",
+      "limitations": "Addresses technical constraints in: The transition to online examinations and assignments raises significant concerns about academic integrity."
+    },
+    {
+      "id": "Addresses technical constraints in: The transition to...",
+      "node_type": "limitation",
+      "year": 2024,
+      "paper_id": "arXiv:2406.15335",
+      "source": "arxiv"
+    }
+  ],
+  "edges": [
+    {
+      "source": "arxiv",
+      "target": "The integration of Generative Artificial Intelligence (GenAI)...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2502.05698",
+      "year": 2025,
+      "evidence": "The integration of Generative Artificial Intelligence (GenAI) into university-level academic writing presents both opportunities and challenges, particularly in relation to cognitive dissonance (CD)."
+    },
+    {
+      "source": "arxiv",
+      "target": "Addresses technical constraints in: The recent emergence...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2604.16328",
+      "year": 2026,
+      "evidence": "Addresses technical constraints in: The recent emergence of generative AI and Large Language Models (LLMs), particularly following the release of ChatGPT in late 2022, has significantly impacted b"
+    },
+    {
+      "source": "arxiv",
+      "target": "However, state-of-the-art GenAI systems driving this transformation...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2506.20463",
+      "year": 2025,
+      "evidence": "However, state-of-the-art GenAI systems driving this transformation are predominantly developed and controlled by a small number of private companies; there is little clarity about their data retention practices and limited user control ove"
+    },
+    {
+      "source": "arxiv",
+      "target": "The workshop brought together researchers in human...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2606.08936",
+      "year": 2026,
+      "evidence": "The workshop brought together researchers in human information interaction and information retrieval to explore key challenges and opportunities in designing and evaluating future academic search systems that integrate GenAI, moving beyond "
+    },
+    {
+      "source": "arxiv",
+      "target": "Generative artificial intelligence (GenAI) tools are increasingly...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2607.24755",
+      "year": 2026,
+      "evidence": "Generative artificial intelligence (GenAI) tools are increasingly used by students in programming education, yet evidence on their educational impact remains mixed."
+    },
+    {
+      "source": "arxiv",
+      "target": "Addresses technical constraints in: This paper aims...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2410.01695",
+      "year": 2024,
+      "evidence": "Addresses technical constraints in: This paper aims at comparing the time when Hong Kong universities used to ban ChatGPT to the current periods where it has become integrated in the academic proc"
+    },
+    {
+      "source": "arxiv",
+      "target": "Despite the growing body of literature about...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2404.19244",
+      "year": 2024,
+      "evidence": "Despite the growing body of literature about AI's impact on academic integrity for undergraduate students, there has been comparatively little attention on the impacts of generative AI for research integrity, and the vital role of instituti"
+    },
+    {
+      "source": "arxiv",
+      "target": "Generative AI challenges academic integrity not only...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2605.29090",
+      "year": 2026,
+      "evidence": "Generative AI challenges academic integrity not only by enabling students to delegate substantial portions of their academic work, but also by blurring the ethical boundaries by which students distinguish acceptable assistance from miscondu"
+    },
+    {
+      "source": "arxiv",
+      "target": "At the same time, it highlights challenges...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2507.02183",
+      "year": 2025,
+      "evidence": "At the same time, it highlights challenges including academic integrity concerns, the risk of over-reliance on AI, and difficulties in verifying originality."
+    },
+    {
+      "source": "arxiv",
+      "target": "Addresses technical constraints in: As generative AI...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2607.14301",
+      "year": 2026,
+      "evidence": "Addresses technical constraints in: As generative AI (GenAI) becomes increasingly embedded in undergraduate academic writing, how students rely on these tools, rather than simply whether they use "
+    },
+    {
+      "source": "arxiv",
+      "target": "Development was also uneven across skills, with...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2610.30599",
+      "year": 2026,
+      "evidence": "Development was also uneven across skills, with improvement in evaluating GenAI outputs perceived as more challenging; assignments were the most frequently selected driver of skill growth."
+    },
+    {
+      "source": "arxiv",
+      "target": "The rise of Large Language Models (LLMs)...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2407.13105",
+      "year": 2024,
+      "evidence": "The rise of Large Language Models (LLMs) such as ChatGPT and Gemini has posed new challenges for the academic community."
+    },
+    {
+      "source": "arxiv",
+      "target": "The widespread adoption of generative artificial intelligence...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2604.04700",
+      "year": 2026,
+      "evidence": "The widespread adoption of generative artificial intelligence (GenAI) tools in higher education has fundamentally altered the conditions under which academic work is produced, challenging long-standing assumptions about authorship, responsi"
+    },
+    {
+      "source": "arxiv",
+      "target": "These findings reveal how GenAI is beginning...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2511.11317",
+      "year": 2025,
+      "evidence": "These findings reveal how GenAI is beginning to transform what it means to be a physicist, highlighting both opportunities for innovation and challenges for academic integrity and learning."
+    },
+    {
+      "source": "arxiv",
+      "target": "However, their integration into academic practice raises...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2408.06872",
+      "year": 2024,
+      "evidence": "However, their integration into academic practice raises significant questions regarding research integrity and security, authorship, and the changing nature of scholarly work."
+    },
+    {
+      "source": "arxiv",
+      "target": "Addresses technical constraints in: Academic writing is...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2310.17143",
+      "year": 2023,
+      "evidence": "Addresses technical constraints in: Academic writing is an indispensable yet laborious part of the research enterprise."
+    },
+    {
+      "source": "arxiv",
+      "target": "Addresses technical constraints in: Despite AI tools...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2604.25389",
+      "year": 2026,
+      "evidence": "Addresses technical constraints in: Despite AI tools becoming increasingly embedded in academic practice, little is known about how university students integrate them into their writing processes."
+    },
+    {
+      "source": "arxiv",
+      "target": "While normative AI literacy frameworks proliferate, empirical...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2601.20749",
+      "year": 2026,
+      "evidence": "While normative AI literacy frameworks proliferate, empirical understanding of how students actually learn to work with generative AI remains limited."
+    },
+    {
+      "source": "arxiv",
+      "target": "However, ensuring the mathematical accuracy and semantic...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2506.02094",
+      "year": 2025,
+      "evidence": "However, ensuring the mathematical accuracy and semantic integrity of generative AI output remains a significant challenge, particularly in Science, Technology, Engineering and Mathematics (STEM) disciplines."
+    },
+    {
+      "source": "arxiv",
+      "target": "Addresses technical constraints in: The transition to...",
+      "predicate": "exhibits_limitation",
+      "paper_id": "arXiv:2406.15335",
+      "year": 2024,
+      "evidence": "Addresses technical constraints in: The transition to online examinations and assignments raises significant concerns about academic integrity."
+    }
+  ],
+  "structural_holes": [
+    {
+      "concept_a": "Bringing-Classroom",
+      "concept_b": "Report-Chiir",
+      "year_a": 2026,
+      "year_b": 2026,
+      "paper_a": "arXiv:2604.16328",
+      "paper_b": "arXiv:2606.08936",
+      "method_graph_distance": 6,
+      "shared_datasets": [
+        "retrieved domain evaluation settings"
+      ],
+      "limitation_a": "Addresses technical constraints in: The recent emergence of generative AI and Large Language Models (LLMs), particularly following the release of ChatGPT in late 2022, has significantly impacted b",
+      "limitation_b": "The workshop brought together researchers in human information interaction and information retrieval to explore key challenges and opportunities in designing and evaluating future academic search systems that integrate GenAI, moving beyond ",
+      "hole_bridge_score": 4.89,
+      "claim_status": "proposed_hypothesis",
+      "structural_gap_rationale": "Candidate hypothesis: 'Bringing-Classroom' (2026) and 'Report-Chiir' (2026) are 6 hops apart in the retrieved corpus graph without direct integration, while addressing retrieved domain evaluation settings. Investigating their combination is a proposed future direction to address their respective limitations."
+    },
+    {
+      "concept_a": "Patterns-Learner-ai",
+      "concept_b": "Because-Wild",
+      "year_a": 2026,
+      "year_b": 2026,
+      "paper_a": "arXiv:2607.24755",
+      "paper_b": "arXiv:2605.29090",
+      "method_graph_distance": 6,
+      "shared_datasets": [
+        "retrieved domain evaluation settings"
+      ],
+      "limitation_a": "Generative artificial intelligence (GenAI) tools are increasingly used by students in programming education, yet evidence on their educational impact remains mixed.",
+      "limitation_b": "Generative AI challenges academic integrity not only by enabling students to delegate substantial portions of their academic work, but also by blurring the ethical boundaries by which students distinguish acceptable assistance from miscondu",
+      "hole_bridge_score": 4.89,
+      "claim_status": "proposed_hypothesis",
+      "structural_gap_rationale": "Candidate hypothesis: 'Patterns-Learner-ai' (2026) and 'Because-Wild' (2026) are 6 hops apart in the retrieved corpus graph without direct integration, while addressing retrieved domain evaluation settings. Investigating their combination is a proposed future direction to address their respective limitations."
+    },
+    {
+      "concept_a": "GenAI-RTS",
+      "concept_b": "Impacts-Generative",
+      "year_a": 2026,
+      "year_b": 2026,
+      "paper_a": "arXiv:2607.14301",
+      "paper_b": "arXiv:2610.30599",
+      "method_graph_distance": 6,
+      "shared_datasets": [
+        "retrieved domain evaluation settings"
+      ],
+      "limitation_a": "Addresses technical constraints in: As generative AI (GenAI) becomes increasingly embedded in undergraduate academic writing, how students rely on these tools, rather than simply whether they use ",
+      "limitation_b": "Development was also uneven across skills, with improvement in evaluating GenAI outputs perceived as more challenging; assignments were the most frequently selected driver of skill growth.",
+      "hole_bridge_score": 4.89,
+      "claim_status": "proposed_hypothesis",
+      "structural_gap_rationale": "Candidate hypothesis: 'GenAI-RTS' (2026) and 'Impacts-Generative' (2026) are 6 hops apart in the retrieved corpus graph without direct integration, while addressing retrieved domain evaluation settings. Investigating their combination is a proposed future direction to address their respective limitations."
+    }
+  ]
+}
